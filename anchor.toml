@@ -1,0 +1,10 @@
+[lcl-host]
+realm-apid = 'localhost'
+
+[org]
+apid = 'haseeb-012'
+
+[service]
+apid = 'stripe-payments'
+category = 'javascript'
+cert-style = 'acme'
